@@ -134,6 +134,8 @@ Since the term $\boldsymbol{B}^{[L1]} \boldsymbol{W}^{[R1]}$ is input-independen
 + \boldsymbol{B}^{[1]}_{\mu_2 \times \nu_2}.
 \end{equation}
 
+{\color{red} One‑layer linear‑threshold neural networks include the bilinear map, an early factor‑disentanglement method. Tenenbaum and Freeman \cite{Tenenbaum2000} employed bilinear maps to separate image style and content, training with SVD instead of modern optimizers like Adam. Pirsiavash et al. \cite{Pirsiavash2009} applied discriminative bilinear models for visual recognition, focusing on video classification and detection. To help readers avoid conceptual confusion, we emphasize that established bilinear‑pooling‑based Bilinear‑CNN approaches follow a markedly different line of investigation and are fundamentally distinct from our proposed two‑dimensional bilinear neural block.}
+ 
 Subsequently, a nonlinear activation function
 \[
 F^{[1]}: \mathbb{R}^{\mu_2 \times \nu_2} \to \mathbb{R}^{\mu_2 \times \nu_2}
@@ -951,7 +953,12 @@ dataset for benchmarking machine learning algorithms. arXiv preprint arXiv:1708.
 
 
 
+\color{red}
+\bibitem{Tenenbaum2000}
+Tenenbaum JB, Freeman WT. Separating style and content with bilinear models. Neural computation. 2000 Jun 1;12(6):1247-83.
 
+\bibitem{Pirsiavash2009}
+Pirsiavash H, Ramanan D, Fowlkes C. Bilinear classifiers for visual recognition. Advances in neural information processing systems. 2009;22.
 
 \end{thebibliography}
 
